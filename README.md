@@ -62,10 +62,8 @@ This dashboard helps stakeholders:
 - Optimize product and outlet strategies.
 - Improve decision-making through data-driven insights.
 
-## 📷 Dashboard Preview
-Add dashboard screenshots here for visualization.
 
 ## 👨‍💻 Author
-**Nani Smiley**
+**Reddy babu Veeraboyana**
 
 Aspiring Data Analyst | Power BI Developer
